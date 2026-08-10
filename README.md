@@ -1,3 +1,5 @@
+
+
 # 🎵 Kokoro TTS 中文版
 
 <div align="center">
@@ -61,6 +63,10 @@ Kokoro TTS中文版是一个功能强大的文本转语音系统，集成了先�
 # Python 3.8+ (推荐3.11)
 # 8GB+ RAM
 # 可选：NVIDIA GPU (4GB+ VRAM)
+
+# 安装核心依赖 (参考 app.py)
+pip install torch torchaudio soundfile flask flask-cors
+pip install kokoro>=0.8.2 'misaki[zh]>=0.8.2'
 ```
 
 #### 2. 一键启动
